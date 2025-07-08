@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "timestamp": "2025-07-08 23:59:00",
+  "id": "d41d8cd98f00b204e9800998ecf8427e",
+  "test_str": "The quick brown fox jumps over the lazy dog.",
+  "pattern": "(quick)\\s(brown)\\s(fox)",
+  "flags": "g"
+}
